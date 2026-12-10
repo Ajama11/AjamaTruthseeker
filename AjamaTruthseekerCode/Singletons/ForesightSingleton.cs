@@ -35,12 +35,15 @@ public class RunScopeForesightSingleton() : CustomSingletonModel(HookType.Run)
 {
     public override async Task AfterRoomEntered(AbstractRoom room)
     {
-        await ModelDb.Singleton<ForesightSingleton>().RunScopeAfterRoomEntered(room);
+        await ForesightSingleton.Instance.RunScopeAfterRoomEntered(room);
     }
 }
 
-public class ForesightSingleton() : CustomSingletonModel(HookType.Combat)
+public class ForesightSingleton : CustomSingletonModel
 {
+    public static ForesightSingleton Instance { get; private set; } = null!;
+    public ForesightSingleton() : base(HookType.Combat) => Instance = this;
+
     private List<ForesightNPreviewCardHolder> _previewHolders = [];
     private Dictionary<int, bool> _previewFocus = [];
     

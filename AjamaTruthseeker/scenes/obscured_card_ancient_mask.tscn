@@ -1,0 +1,19 @@
+[gd_scene load_steps=2 format=3 uid="uid://dgoi7wragvvjs"]
+
+[ext_resource type="Texture2D" uid="uid://cpjmjci1bbyro" path="res://AjamaTruthseeker/images/ui/ui_card_mask.png" id="1_4v52b"]
+
+[node name="AjamaTruthseekerObscuredMask" type="TextureRect"]
+clip_children = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -148.46506
+offset_top = -210.71
+offset_right = -1477.9202
+offset_bottom = -458.7
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.5, 0.5)
+mouse_filter = 2
+texture = ExtResource("1_4v52b")
+expand_mode = 1
